@@ -1,0 +1,26 @@
+{
+  "name": "Mariya Cake House - Delicious Homemade Cakes",
+  "short_name": "Mariya Cake",
+  "description": "Order freshly baked, customized cakes, pastries, and desserts from Mariya Cake House",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5c3a21",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["shopping", "food", "lifestyle"],
+  "lang": "en-IN"
+}
